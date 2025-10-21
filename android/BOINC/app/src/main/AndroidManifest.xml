@@ -69,14 +69,14 @@
                 android:exported="false">
             <meta-data
                     android:name="android.support.PARENT_ACTIVITY"
-                    android:value="edu.berkeley.boinc.BOINCActivity" />
+                    android:value="com.socialcompute.network.BOINCActivity" />
         </activity>
         <activity
                 android:name=".ui.eventlog.EventLogActivity"
                 android:label="@string/menu_eventlog">
             <meta-data
                     android:name="android.support.PARENT_ACTIVITY"
-                    android:value="edu.berkeley.boinc.BOINCActivity" />
+                    android:value="com.socialcompute.network.BOINCActivity" />
         </activity>
         <activity
                 android:name=".SplashActivity"
@@ -152,7 +152,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
 
                 <data
-                        android:path="edu.berkeley.boinc"
+                        android:path="com.socialcompute.network"
                         android:scheme="package" />
             </intent-filter>
         </receiver>
@@ -163,4 +163,6 @@
     </application>
 
 </manifest>
+
+
 
