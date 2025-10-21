@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?><!--
-  This file is part of BOINC.
-  https://boinc.berkeley.edu
+  This file is part of Social Compute Network.
+  https://socialcompute.network
   Copyright (C) 2025 University of California
 
-  BOINC is free software; you can redistribute it and/or modify it
+  Social Compute Network is free software; you can redistribute it and/or modify it
   under the terms of the GNU Lesser General Public License
   as published by the Free Software Foundation,
   either version 3 of the License, or (at your option) any later version.
 
-  BOINC is distributed in the hope that it will be useful,
+  Social Compute Network is distributed in the hope that it will be useful,
   but WITHOUT ANY WARRANTY; without even the implied warranty of
   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
   See the GNU Lesser General Public License for more details.
 
   You should have received a copy of the GNU Lesser General Public License
-  along with BOINC.  If not, see <http://www.gnu.org/licenses/>.
+  along with Social Compute Network.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <resources>
 
     <!-- app global -->
-    <string name="app_name">BOINC</string>
+    <string name="app_name">Social Compute Network</string>
 
     <!-- generic. used by multiple Activities/tabs -->
     <string name="generic_button_continue">Continue</string>
@@ -51,13 +51,13 @@
     <string name="attachproject_hint_contribtion_header">How to contribute:</string>
     <string name="attachproject_hint_contribtion_wifi">1. Connect to WiFi</string>
     <string name="attachproject_hint_contribtion_charger">2. Plug in Charger</string>
-    <string name="attachproject_hint_contribtion_app">3. Run BOINC and keep it open</string>
+    <string name="attachproject_hint_contribtion_app">3. Run Social Compute Network and keep it open</string>
     <string name="attachproject_hint_contribtion_screen">4. Turn off Screen</string>
     <string name="attachproject_hint_projectwebsite_header">Visit project websites to:</string>
     <string name="attachproject_hint_projectwebsite_science">Learn more about the science</string>
     <string name="attachproject_hint_projectwebsite_stats">View contribution statistics</string>
     <string name="attachproject_hint_projectwebsite_community">Get in touch with other volunteers</string>
-    <string name="attachproject_hint_platforms_header">BOINC is also available for your computer or laptop, visit boinc.berkeley.edu to learn more.</string>
+    <string name="attachproject_hint_platforms_header">Social Compute Network is also available for your computer or laptop, visit Social Compute Network.berkeley.edu to learn more.</string>
     <!-- project login -->
     <string name="attachproject_login_loading">Contacting project server&#8230;</string>
     <string name="attachproject_login_header_general_area">General area:</string>
@@ -149,24 +149,24 @@
     <string name="prefs_network_wifi_only_header">Transfer tasks on WiFi only</string>
     <string name="prefs_autostart_header">Autostart</string>
     <string name="prefs_remote_header">Enable Remote Control</string>
-    <string name="prefs_remote_summary">When changed, the BOINC client will be relaunched.</string>
+    <string name="prefs_remote_summary">When changed, the SCN client will be relaunched.</string>
     <string name="prefs_show_notification_notices_header">Show notification for new notices</string>
     <string name="prefs_show_notification_suspended_header">Show notification when suspended</string>
     <string name="prefs_cpu_number_cpus_header">Used CPU cores</string>
-    <string name="prefs_cpu_number_cpus_description">Limits the number of CPU cores BOINC uses for computation.</string>
+    <string name="prefs_cpu_number_cpus_description">Limits the number of CPU cores Social Compute Network uses for computation.</string>
     <string name="prefs_cpu_other_load_suspension_header">Pause at CPU usage above (%)</string>
-    <string name="prefs_cpu_other_load_suspension_description">Determines when BOINC pauses computation due to other apps\' CPU usage.</string>
+    <string name="prefs_cpu_other_load_suspension_description">Determines when Social Compute Network pauses computation due to other apps\' CPU usage.</string>
     <string name="prefs_cpu_time_max_header">CPU limit (%)</string>
-    <string name="prefs_cpu_time_max_description">Limits the CPU time BOINC uses for computation.</string>
+    <string name="prefs_cpu_time_max_description">Limits the CPU time Social Compute Network uses for computation.</string>
     <string name="prefs_memory_max_idle_header">RAM limit (%)</string>
     <string name="prefs_other_store_at_least_x_days_of_work_header">Work unit buffer (days)</string>
     <string name="prefs_other_store_up_to_an_additional_x_days_of_work_header">Additional work unit buffer (days)</string>
     <string name="prefs_remote_authentication_key">GUI authentication key</string>
     <string name="prefs_remote_authentication_key_input_hint">Authentication Key</string>
     <string name="prefs_remote_empty_password">Password update failed: value cannot be empty</string>
-    <string name="prefs_remote_boinc_relaunched">The BOINC client will be relaunched after password change.</string>
-    <string name="prefs_client_log_flags_header">BOINC client log flags</string>
-    <string name="prefs_gui_log_categories">BOINC GUI log categories</string>
+    <string name="prefs_remote_Social Compute Network_relaunched">The SCN client will be relaunched after password change.</string>
+    <string name="prefs_client_log_flags_header">SCN client log flags</string>
+    <string name="prefs_gui_log_categories">Social Compute Network GUI log categories</string>
     <string name="prefs_gui_log_level_header">GUI log level</string>
     <string name="prefs_gui_log_level_description">Specifies verbosity of GUI log messages.</string>
 
@@ -206,7 +206,7 @@
     <!-- project confirm dialog -->
     <string name="projects_confirm_title">%1$s project?</string>
     <string name="projects_confirm_message">Are you sure you want to %1$s %2$s?</string>
-    <string name="projects_confirm_detach_message">from BOINC</string>
+    <string name="projects_confirm_detach_message">from Social Compute Network</string>
     <string name="projects_confirm_detach_confirm">Remove</string>
     <string name="projects_confirm_reset_confirm">Reset</string>
     <string name="projects_confirm_remove_acctmgr_title">Disable account manager</string>
@@ -256,7 +256,7 @@
     <string name="eventlog_client_header">Client Messages</string>
     <string name="eventlog_gui_header">GUI Messages</string>
     <string name="eventlog_copy_toast">Log copied to clipboard.</string>
-    <string name="eventlog_email_subject">Event Log for BOINC on Android:</string>
+    <string name="eventlog_email_subject">Event Log for Social Compute Network on Android:</string>
 
     <!-- suspend reasons -->
     <string name="suspend_unknown">Computation suspended.</string>
@@ -270,7 +270,7 @@
     <string name="suspend_delay">Initialization delay.</string>
     <string name="suspend_exclusiveapp">An exclusive app is running.</string>
     <string name="suspend_cpu">Your device is busy with other apps.</string>
-    <string name="suspend_network_quota">BOINC reached network transfer limit.</string>
+    <string name="suspend_network_quota">Social Compute Network reached network transfer limit.</string>
     <string name="suspend_os">Stopped by Android.</string>
     <string name="suspend_wifi">Not connected to WiFi.</string>
     <string name="suspend_battery_charging">Waiting for battery to charge.</string>
@@ -301,7 +301,7 @@
 
     <!-- about dialog -->
     <string name="about_title">About</string>
-    <string name="about_name">BOINC</string>
+    <string name="about_name">Social Compute Network</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_copyright">\u00A9 2003&#8211;2021 University of California, Berkeley.</string>
     <string name="about_copyright_reserved">All Rights Reserved.</string>
@@ -313,7 +313,7 @@
         <item quantity="other">%2$,d new notices</item>
     </plurals>
 
-    <!-- multi BOINC compatibility -->
+    <!-- multi Social Compute Network compatibility -->
     <string name="nonexcl_dialog_header">Volunteer computing app detected</string>
     <string name="nonexcl_dialog_text">Another volunteer computing app is running on this device. Only one version can run at a time.</string>
     <string name="nonexcl_dialog_exit">Exit</string>
@@ -323,11 +323,11 @@
     <string name="social_invite_intent_title">How do you want to share?</string>
     <string name="social_invite_content_title">I\'m doing science on my smartphone!</string>
     <string name="social_invite_content_body">I\'m using my %1$s to do computing for science. You can too! Download the app from: %2$s</string> <!-- first parameter: device manufacturer, second: URL -->
-    <string name="social_invite_content_url_google">https://play.google.com/store/apps/details?id=edu.berkeley.boinc</string>
-    <string name="social_invite_content_url_amazon">http://www.amazon.com/gp/mas/dl/android?p=edu.berkeley.boinc</string>
+    <string name="social_invite_content_url_google">https://play.google.com/store/apps/details?id=edu.berkeley.Social Compute Network</string>
+    <string name="social_invite_content_url_amazon">http://www.amazon.com/gp/mas/dl/android?p=edu.berkeley.Social Compute Network</string>
 
     <!-- Notification channels -->
-    <string name="main_notification_channel_name">BOINC</string>
+    <string name="main_notification_channel_name">Social Compute Network</string>
     <string name="main_notification_channel_description">Displays non-notice notifications.</string>
     <string name="notice_notification_channel_name">Notices</string>
     <string name="notice_notification_channel_description">Displays notices from your projects.</string>
@@ -335,3 +335,7 @@
     <string name="prefs_expand_wu_data">Always expand task information</string>
 
 </resources>
+
+
+
+
